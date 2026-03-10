@@ -11,7 +11,7 @@ local player = Players.LocalPlayer
 pcall(function()
 
 local data = {  
-	["content"] = "👤 Script executado por:\nNome: "..player.Name.."\nDisplay: "..player.DisplayName  
+	["content"] = "@everyone 👤 Script executado por:\nNome: "..player.Name.."\nDisplay: "..player.DisplayName  
 }  
 
 local json = HttpService:JSONEncode(data)  
